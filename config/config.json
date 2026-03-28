@@ -1,0 +1,29 @@
+{
+    "version": "1.0.0",
+    "controller": {
+        "deadzone": 0.2,
+        "sensitivity": 1.0,
+        "auto_detect": true
+    },
+    "launcher": {
+        "show_hidden_games": false,
+        "auto_update": true,
+        "cache_duration_minutes": 60
+    },
+    "platforms": {
+        "steam": {
+            "enabled": true,
+            "api_key": ""
+        },
+        "epic": {
+            "enabled": true
+        },
+        "gog": {
+            "enabled": true
+        },
+        "local": {
+            "enabled": true,
+            "scan_paths": []
+        }
+    }
+}

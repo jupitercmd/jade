@@ -1,0 +1,36 @@
+{
+    "default": {
+        "xbox": {
+            "left_stick_x": "mouse_x",
+            "left_stick_y": "mouse_y",
+            "right_stick_x": "mouse_x",
+            "right_stick_y": "mouse_y",
+            "d_pad_up": "move_cursor_up",
+            "d_pad_down": "move_cursor_down",
+            "d_pad_left": "move_cursor_left",
+            "d_pad_right": "move_cursor_right",
+            "a": "left_click",
+            "b": "right_click",
+            "x": "open_keyboard",
+            "y": "context_menu",
+            "start": "system_menu",
+            "back": "back"
+        },
+        "playstation": {
+            "left_stick_x": "mouse_x",
+            "left_stick_y": "mouse_y",
+            "right_stick_x": "mouse_x",
+            "right_stick_y": "mouse_y",
+            "dpad_up": "move_cursor_up",
+            "dpad_down": "move_cursor_down",
+            "dpad_left": "move_cursor_left",
+            "dpad_right": "move_cursor_right",
+            "cross": "left_click",
+            "circle": "right_click",
+            "square": "open_keyboard",
+            "triangle": "context_menu",
+            "options": "system_menu",
+            "share": "back"
+        }
+    }
+}
